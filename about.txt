@@ -1,0 +1,12 @@
+ <!-- About Section -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">О школе</span>
+          <h2 class="section-title">
+            Почему выбирают <span class="gradient-text">DevElite</span>
+          </h2>
+          <p class="section-subtitle">
+            Мы создали уникальную образовательную платформу для тех, кто хочет стать профессиональным разработчиком
+          </p>
+        </div>
